@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Registration Form</title>
+</head>
+<body>
+
+  <div style="border: 2px solid black; padding: 20px; width: 500px; margin: auto;">
+    
+    
+      <h2 style="display: inline;"> <center>Registration Form</center></h2>
+    
+    
+    <marquee behavior="scroll" direction="right" scrollamount="5">
+      <h3 style="display: inline;">Fill details below</h3>
+    </marquee>
+
+    <form action="#" method="post">
+      <label for="name">Name:</label><br>
+      <input type="text" id="name" name="name"><br><br>
+
+      <label for="age">Age:</label><br>
+      <input type="number" id="age" name="age"><br><br>
+
+      <label for="phone">Phone no.:</label><br>
+      <input type="tel" id="phone" name="phone"><br><br>
+
+      <label>Course:</label><br>
+      <input type="checkbox" id="c1" name="course" value="C1">
+      <label for="c1">C1</label>
+      <input type="checkbox" id="c2" name="course" value="C2">
+      <label for="c2">C2</label>
+      <input type="checkbox" id="c3" name="course" value="C3">
+      <label for="c3">C3</label>
+      <input type="checkbox" id="c4" name="course" value="C4">
+      <label for="c4">C4</label><br><br>
+
+      <label>Hobby:</label><br>
+      <input type="checkbox" id="h1" name="hobby" value="H1">
+      <label for="h1">H1</label>
+      <input type="checkbox" id="h2" name="hobby" value="H2">
+      <label for="h2">H2</label>
+      <input type="checkbox" id="h3" name="hobby" value="H3">
+      <label for="h3">H3</label>
+      <input type="checkbox" id="h4" name="hobby" value="H4">
+      <label for="h4">H4</label><br><br>
+
+      <label for="temp-password">Temp password:</label><br>
+      <input type="password" id="temp-password" name="temp-password"><br><br>
+
+      <label for="dob">D.O.B:</label><br>
+      <input type="date" id="dob" name="dob"><br><br>
+
+      <label for="domain">Domain Expert:</label><br>
+      <select id="domain" name="domain">
+        <option value="">--Select Domain--</option>
+        <option value="Web Development">Web Development</option>
+        <option value="Data Science">Data Science</option>
+        <option value="Cybersecurity">Cybersecurity</option>
+        <option value="AI/ML">AI/ML</option>
+        <option value="Cloud Computing">Cloud Computing</option>
+      </select><br><br>
+
+      <label for="upload">Upload Result:</label><br>
+      <input type="file" id="upload" name="upload"><br><br>
+
+      <label for="remarks">Remarks:</label><br>
+      <textarea id="remarks" name="remarks" rows="4" cols="40"></textarea><br><br>
+
+      <input type="submit" value="Submit">
+      <input type="reset" value="Reset">
+    </form>
+  </div>
+
+</body>
+</html>

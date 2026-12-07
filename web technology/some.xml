@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<bookstore>
+  <book id="b1" genre="tech">
+    <title>Learning Generative AI</title>
+    <author>
+      <first>Jane</first>
+      <last>Doe</last>
+    </author>
+    <price currency="USD">39.99</price>
+  </book>
+</bookstore>

@@ -1,0 +1,87 @@
+/* General Styles */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+}
+
+/* Header */
+.header {
+    background-color: #ffcc00;
+    text-align: center;
+    padding: 20px;
+}
+
+.header h1 {
+    margin: 0;
+    color: #333;
+}
+
+.header p {
+    margin: 5px 0 0;
+    color: #555;
+}
+.content {
+    display: flex;
+    padding: 20px;
+    background-color: #99ff33;
+    gap: 20px;
+}
+
+/* Main Section */
+.main-section {
+    flex: 3;
+}
+
+.post {
+    background-color: #d9ffcc;
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.post h2 {
+    margin: 0;
+    color: #333;
+}
+
+.post .meta {
+    font-size: 0.9em;
+    color: #555;
+    margin: 5px 0 10px;
+}
+
+/* Sidebar */
+.sidebar {
+    flex: 1;
+    background-image: url('https://tse3.mm.bing.net/th?id=OIP.Mjt-UYfoxqBuev1gMRWZzgHaEK&pid=Api&P=0&h=180');
+    background-size: contain;
+    padding: 20px;
+    border-radius: 10px;
+    color: #ffffff;
+    text-shadow: 1px 1px 2px white;
+}
+
+.sidebar h3 {
+    margin-bottom: 10px;
+}
+
+.sidebar ul {
+    list-style: none;
+    padding: 0;
+}
+
+.sidebar li {
+    margin-bottom: 10px;
+}
+
+.sidebar a {
+    color: blue;
+    text-decoration: none;
+}
+
+.sidebar a:hover {
+    text-decoration: underline;
+}
