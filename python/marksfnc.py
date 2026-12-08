@@ -3,4 +3,8 @@ def marks():
     chemistry=int(input("enter the number of chemistry:"))
     physics=int(input("enter the number of physics:"))
     english=int(input("enter the number of english:"))
+    print(f"maths marks is {maths}")
+    print(f"chemistry marks is {chemistry}")
+    print(f"physics marks is {physics}")
+    print(f"english marks is {english}")
 marks()    
